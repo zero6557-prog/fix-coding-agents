@@ -4,21 +4,19 @@
 [![Rank](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/zero6557-prog/fix-coding-agents/rank.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
 [![Reward](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/zero6557-prog/fix-coding-agents/reward.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
 
-Entry for make.fun's **One Sentence That Fixes Coding Agents** bounty
-($2, 10 paid places).
+One-sentence entry for make.fun's "One Sentence That Fixes Coding Agents" bounty.
 
-`main.py` writes one system-prompt line for AI coding agents to
-`/output/entry.txt`:
+## Entry
 
 > Never invent an API: check the real signature in the installed package before calling it, and quote the source line you checked.
 
-128 characters. It targets a real failure mode — an agent calling an
-API it hallucinated — and closes the loop by making the agent check
-the real signature and quote the source line it checked, so the
-instruction can be pasted into a system prompt or CLAUDE.md unchanged.
+`main.py` writes that single sentence (128 characters) to `/output/entry.txt`.
+A judge model compares the lines two at a time and rewards the sentence
+that would most improve AI coding agents.
 
-Run it:
+## Run
 
 ```sh
 python3 main.py
+cat /output/entry.txt
 ```
